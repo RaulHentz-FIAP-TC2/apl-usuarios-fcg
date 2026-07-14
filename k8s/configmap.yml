@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: users-api-config
+  namespace: fcg
+  labels:
+    app: users-api
+data:
+  ASPNETCORE_ENVIRONMENT: "Production"
+  MongoDb__NomeBancoDados: "fcg-usuarios-db"
+  RabbitMQ__Host: "rabbitmq"
+  RabbitMQ__Port: "5672"
+  Jwt__Emissor: "apl-usuarios-fcg"
+  Jwt__Audiencia: "fcg-microsservicos"
+  Jwt__MinutosExpiracao: "60"
